@@ -36,5 +36,5 @@
 - Đảm bảo số điện thoại nhận SMS ("+84356750153") phù hợp.
 
 ## Tác giả
-- Nguyễn Nam (NamM0402)
-- GitHub: [https://github.com/NamM0402/MAZE-BOBOT](https://github.com/NamM0402/MAZE-BOBOT)
+-  Nam (NamM0402)
+
