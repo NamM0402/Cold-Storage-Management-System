@@ -36,5 +36,10 @@
 - Đảm bảo số điện thoại nhận SMS ("+84356750153") phù hợp.
 
 ## Tác giả
+<<<<<<< HEAD
 - TranNamM0402)
 - GitHub: [https://github.com/NamM0402/Cold-Storage-Management-System](https://github.com/NamM0402/Cold-Storage-Management-System)
+=======
+-  Nam (NamM0402)
+
+>>>>>>> 57e68f00d40cabbf38bb55ee795f018c0009ed33
